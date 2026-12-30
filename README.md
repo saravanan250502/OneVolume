@@ -23,9 +23,15 @@ Ever turned the volume up to hear quiet dialogue, then scrambled for the remote 
 - 👨‍👩‍👧 **Family viewing** — cap the volume for kids and set a sleep timer
 - 🎧 **Dialogue-heavy shows** — clear voices without cranking everything else up
 
-## 📸 Screenshot
+## 📸 Screenshots
 
-_Screenshot coming soon._
+![OneVolume popup preview](assets/popup.svg)
+
+![Live loudness meter preview](assets/meter.svg)
+
+![Presets preview](assets/presets.svg)
+
+_Preview images illustrating the popup, live loudness meter and presets._
 
 ## 🚀 Install
 
