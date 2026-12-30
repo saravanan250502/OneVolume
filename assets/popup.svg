@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#0f172a"/></linearGradient></defs>
+<rect width="640" height="400" rx="24" fill="url(#g)"/>
+<text x="40" y="64" font-size="34" font-weight="700" fill="#fff">🔊 OneVolume</text>
+<text x="40" y="96" font-size="17" fill="#c7d2fe">Auto volume leveller — ON ✅</text>
+<rect x="40" y="130" width="560" height="86" rx="16" fill="#ffffff" fill-opacity="0.08"/>
+<text x="64" y="168" font-size="18" fill="#e2e8f0">Dialogue lifted 🎙️   Songs &amp; ads levelled 📢</text>
+<rect x="64" y="186" width="512" height="12" rx="6" fill="#334155"/><rect x="64" y="186" width="360" height="12" rx="6" fill="#22c55e"/>
+<text x="40" y="268" font-size="18" fill="#e2e8f0">🎬 Movie      🌙 Night      🎭 Dialogue</text>
+<text x="40" y="320" font-size="18" fill="#e2e8f0">One comfortable volume. No more remote. 🍿</text>
+<rect x="40" y="340" width="180" height="38" rx="19" fill="#6366f1"/><text x="74" y="365" font-size="16" font-weight="700" fill="#fff">Levelling ON</text>
+</svg>
